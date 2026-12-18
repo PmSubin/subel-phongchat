@@ -34,905 +34,1266 @@
    130346
   ]
  },
+ "time": "Từ ngày tỉnh dậy gần Mondstadt tới Snezhnaya (bản 7.3)",
+ "role": "Chơi Nhà Lữ Hành (Aether hoặc Lumine, có Paimon theo cùng) hoặc nhân vật riêng của bạn; khi đó hai anh em vẫn có trong truyện.\nVào ở chương nào cũng được: khởi đầu, Mondstadt, Liyue, Inazuma, Sumeru, Fontaine, Natlan, Nod-Krai, Snezhnaya hoặc một mốc bất kỳ.",
+ "world": "Teyvat bảy nước, bảy vị Thần. Cặp song sinh bị Thiên Lý chặn đường; một người đi tìm, một người đứng đầu Giáo Đoàn Vực Sâu.\nMọi sự kiện của cốt truyện chính chạy đúng thứ tự game, từng nhịp, không bỏ sót; bạn đổi được cách nó diễn ra, nhưng phải trả giá.",
+ "highlights": [
+  "Đủ mọi chương chính từ Mondstadt tới Snezhnaya, đúng thứ tự từng sự kiện",
+  "Chọn vai Nhà Lữ Hành hay nhân vật riêng, vào ở chương nào cũng được",
+  "Thang tình cảm chậm như đời thật, ghen tuông, tin đồn và biến cố lớn mỗi nước"
+ ],
+ "places": [
+  [
+   "Mondstadt",
+   "Thành gió và tự do, Phong Thần Barbatos"
+  ],
+  [
+   "Liyue",
+   "Cảng khế ước, Nham Thần Morax"
+  ],
+  [
+   "Inazuma",
+   "Quần đảo vĩnh hằng, Lôi Thần Ei"
+  ],
+  [
+   "Sumeru",
+   "Rừng mưa, sa mạc, Thảo Thần Nahida"
+  ],
+  [
+   "Fontaine",
+   "Thành nước và tòa án, Furina, Neuvillette"
+  ],
+  [
+   "Natlan",
+   "Bộ lạc núi lửa, Hỏa Thần Mavuika"
+  ],
+  [
+   "Nod-Krai",
+   "Đất tuyết dưới vầng trăng giả"
+  ],
+  [
+   "Snezhnaya",
+   "Kinh đô băng tuyết của Nữ hoàng"
+  ]
+ ],
+ "factions": [
+  [
+   "Fatui",
+   "Quân Snezhnaya, các Quan Chấp Hành đi lấy Gnosis"
+  ],
+  [
+   "Giáo Đoàn Vực Sâu",
+   "Do người thân song sinh của Nhà Lữ Hành dẫn dắt"
+  ],
+  [
+   "Celestia",
+   "Thiên Lý, kẻ chặn đường hai anh em"
+  ]
+ ],
+ "arcs": [],
+ "secrets": [],
+ "side": [],
+ "endings": [],
+ "rules": [],
  "cast": [
   {
    "c": "C01",
    "n": "Aether",
    "a": "",
+   "r": "Nhà Lữ Hành (mặc định), song sinh",
+   "mind": "điềm tĩnh, tốt bụng, kiên định",
    "love": true
   },
   {
    "c": "C02",
    "n": "Lumine",
    "a": "",
+   "r": "Công chúa Vực Sâu (mặc định), song sinh",
+   "mind": "dịu, quyết, giữ bí mật",
    "love": true
   },
   {
    "c": "C03",
    "n": "Paimon",
    "a": "",
+   "r": "người dẫn đường biết bay",
+   "mind": "ồn, tham ăn, trung thành",
    "love": false
   },
   {
    "c": "C04",
    "n": "Dainsleif",
    "a": "Dain",
+   "r": "Người Giữ Cành, \"Kiếm Hoàng Hôn\" Khaenri'ah",
+   "mind": "u uất, kín, che chở",
    "love": true
   },
   {
    "c": "C05",
    "n": "Venti",
    "a": "Barbatos, Phong Thần",
+   "r": "thi sĩ; Phong Thần Barbatos",
+   "mind": "đùa cợt, tự do, mê rượu",
    "love": true
   },
   {
    "c": "C06",
    "n": "Jean",
    "a": "",
+   "r": "Quyền Đoàn trưởng Kỵ Sĩ Tây Phong",
+   "mind": "tận tụy, hiền, quá tải",
    "love": true
   },
   {
    "c": "C07",
    "n": "Amber",
    "a": "",
+   "r": "Kỵ sĩ trinh sát",
+   "mind": "vui, nhiệt, thẳng",
    "love": true
   },
   {
    "c": "C08",
    "n": "Kaeya",
    "a": "",
+   "r": "Đội trưởng Kỵ binh, gốc Khaenri'ah (bí mật)",
+   "mind": "duyên, ranh, kín",
    "love": true
   },
   {
    "c": "C09",
    "n": "Lisa",
    "a": "",
+   "r": "thủ thư Kỵ Sĩ",
+   "mind": "lười, sắc, hay trêu",
    "love": true
   },
   {
    "c": "C10",
    "n": "Diluc",
    "a": "",
+   "r": "chủ trang trại Dawn, anh hùng bóng đêm",
+   "mind": "lạnh, che chở, độc lập",
    "love": true
   },
   {
    "c": "C11",
    "n": "Barbara",
    "a": "",
+   "r": "mục sư, thần tượng; em Jean",
+   "mind": "ngọt, tận tâm",
    "love": true
   },
   {
    "c": "C12",
    "n": "Klee",
    "a": "",
+   "r": "bé bom của Kỵ Sĩ; con Alice",
+   "mind": "nghịch, hồn nhiên",
    "love": false
   },
   {
    "c": "C13",
    "n": "Mona",
    "a": "",
+   "r": "chiêm tinh gia",
+   "mind": "kiêu, nghèo, tài",
    "love": true
   },
   {
    "c": "C14",
    "n": "Albedo",
    "a": "",
+   "r": "Đội trưởng giả kim; người nhân tạo của Rhinedottir (bí mật)",
+   "mind": "điềm, tò mò, xa cách",
    "love": true
   },
   {
    "c": "C15",
    "n": "Sucrose",
    "a": "",
+   "r": "trợ lý giả kim",
+   "mind": "nhút nhát, chăm",
    "love": true
   },
   {
    "c": "C16",
    "n": "Eula",
    "a": "",
+   "r": "Đội trưởng du kích, dòng Lawrence",
+   "mind": "kiêu, \"ghi thù\", tốt ngầm",
    "love": true
   },
   {
    "c": "C17",
    "n": "Rosaria",
    "a": "",
+   "r": "nữ tu, mạng ngầm Nhà Thờ",
+   "mind": "lạnh, lười, sắc",
    "love": true
   },
   {
    "c": "C18",
    "n": "Noelle",
    "a": "",
+   "r": "hầu gái tập sự Kỵ Sĩ",
+   "mind": "chăm, khiêm, mạnh",
    "love": true
   },
   {
    "c": "C19",
    "n": "Bennett",
    "a": "",
+   "r": "mạo hiểm giả xui xẻo",
+   "mind": "lạc quan, liều",
    "love": true
   },
   {
    "c": "C20",
    "n": "Fischl",
    "a": "",
+   "r": "trinh sát Hội Mạo Hiểm, cùng quạ Oz",
+   "mind": "kịch, cô đơn",
    "love": true
   },
   {
    "c": "C21",
    "n": "Razor",
    "a": "",
+   "r": "chàng sói ở Wolvendom",
+   "mind": "hoang dã, trung thành",
    "love": true
   },
   {
    "c": "C22",
    "n": "Diona",
    "a": "",
+   "r": "pha chế quán Đuôi Mèo",
+   "mind": "cáu, đáng yêu",
    "love": false
   },
   {
    "c": "C23",
    "n": "Mika",
    "a": "",
+   "r": "kỵ sĩ vẽ bản đồ",
+   "mind": "rụt rè, chăm",
    "love": true
   },
   {
    "c": "C24",
    "n": "Dvalin",
    "a": "",
+   "r": "rồng Tứ Phong, Phong Ma Long",
+   "mind": "kiêu, bị thương, trung thành",
    "love": false
   },
   {
    "c": "C25",
    "n": "Signora",
    "a": "La Signora",
+   "r": "Quan Chấp Hành 8 (chết ở I3)",
+   "mind": "lạnh, kiêu, tàn nhẫn",
    "love": true
   },
   {
    "c": "C26",
    "n": "Varka",
    "a": "",
+   "r": "Đoàn trưởng Kỵ Sĩ, đi viễn chinh phía bắc",
+   "mind": "hào sảng, vững",
    "love": true
   },
   {
    "c": "C27",
    "n": "Durin",
    "a": "",
+   "r": "rồng tái sinh làm người ở N7, tâm trí mới",
+   "mind": "tinh nghịch, ngây thơ",
    "love": false
   },
   {
    "c": "C28",
    "n": "Lohen",
    "a": "",
+   "r": "Phó đội trưởng Kỵ Sĩ",
+   "mind": "kiệm lời, tham vọng",
    "love": true
   },
   {
    "c": "C29",
    "n": "Dahlia",
    "a": "",
+   "r": "trợ tế Nhà Thờ",
+   "mind": "hiền, chu đáo",
    "love": true
   },
   {
    "c": "C30",
    "n": "Zhongli",
    "a": "Morax, Nham Thần",
+   "r": "khách khanh Vãng Sinh Đường; Nham Thần Morax",
+   "mind": "uyên bác, chậm rãi, không mang tiền",
    "love": true
   },
   {
    "c": "C31",
    "n": "Childe",
    "a": "Tartaglia",
+   "r": "Tartaglia, Quan Chấp Hành 11",
+   "mind": "hiếu chiến, vui, thương em",
    "love": true
   },
   {
    "c": "C32",
    "n": "Ningguang",
    "a": "",
+   "r": "Thiên Quyền Thất Tinh",
+   "mind": "sắc, tham vọng, thanh lịch",
    "love": true
   },
   {
    "c": "C33",
    "n": "Keqing",
    "a": "",
+   "r": "Ngọc Hành Thất Tinh",
+   "mind": "chăm, thẳng, kiêu",
    "love": true
   },
   {
    "c": "C34",
    "n": "Ganyu",
    "a": "",
+   "r": "thư ký Thất Tinh, nửa kỳ lân",
+   "mind": "chăm, e thẹn, tận tụy",
    "love": true
   },
   {
    "c": "C35",
    "n": "Xiao",
    "a": "",
+   "r": "Dạ Xoa, ở Vọng Thư",
+   "mind": "xa cách, nặng nghiệp",
    "love": true
   },
   {
    "c": "C36",
    "n": "Hu Tao",
    "a": "",
+   "r": "chủ Vãng Sinh Đường",
+   "mind": "tinh quái, hay trêu, sâu sắc",
    "love": true
   },
   {
    "c": "C37",
    "n": "Beidou",
    "a": "",
+   "r": "thuyền trưởng Nam Thập Tự",
+   "mind": "hào phóng, bạo",
    "love": true
   },
   {
    "c": "C38",
    "n": "Xiangling",
    "a": "",
+   "r": "đầu bếp Vạn Dân Đường",
+   "mind": "hăng hái, vui",
    "love": true
   },
   {
    "c": "C39",
    "n": "Xingqiu",
    "a": "",
+   "r": "thiếu gia Phi Vân, kiếm sĩ đọc sách",
+   "mind": "lém, trượng nghĩa",
    "love": true
   },
   {
    "c": "C40",
    "n": "Chongyun",
    "a": "",
+   "r": "trừ tà sư thuần dương",
+   "mind": "nghiêm, sợ nóng",
    "love": true
   },
   {
    "c": "C41",
    "n": "Xinyan",
    "a": "",
+   "r": "ca sĩ rock",
+   "mind": "gai góc, tốt bụng",
    "love": true
   },
   {
    "c": "C42",
    "n": "Yelan",
    "a": "",
+   "r": "mật thám của Ningguang",
+   "mind": "bí ẩn, đùa, lạnh tay",
    "love": true
   },
   {
    "c": "C43",
    "n": "Shenhe",
    "a": "",
+   "r": "đệ tử tiên nhân, dây đỏ trói sát khí",
+   "mind": "lạnh, chân thành",
    "love": true
   },
   {
    "c": "C44",
    "n": "Yun Jin",
    "a": "",
+   "r": "đào hát",
+   "mind": "thanh lịch, nguyên tắc",
    "love": true
   },
   {
    "c": "C45",
    "n": "Yanfei",
    "a": "",
+   "r": "cố vấn luật, nửa tiên",
+   "mind": "sắc, vui",
    "love": true
   },
   {
    "c": "C46",
    "n": "Baizhu",
    "a": "",
+   "r": "chủ hiệu thuốc Bubu",
+   "mind": "hiền, ranh, ốm yếu",
    "love": true
   },
   {
    "c": "C47",
    "n": "Qiqi",
    "a": "",
+   "r": "cương thi học việc ở Bubu",
+   "mind": "hay quên",
    "love": false
   },
   {
    "c": "C48",
    "n": "Yaoyao",
    "a": "",
+   "r": "đệ tử tiên nhân",
+   "mind": "ngoan, chăm",
    "love": false
   },
   {
    "c": "C49",
    "n": "Xianyun",
    "a": "",
+   "r": "Lưu Vân Tá Phong Chân Nhân, tiên hạc",
+   "mind": "kiêu, thương học trò",
    "love": true
   },
   {
    "c": "C50",
    "n": "Bà Ping",
    "a": "Ping",
+   "r": "tiên nhân ẩn, dáng bà cụ",
+   "mind": "hiền, uyên thâm",
    "love": false
   },
   {
    "c": "C51",
    "n": "Gaming",
    "a": "",
+   "r": "múa lân",
+   "mind": "nhiệt, hiếu thảo",
    "love": true
   },
   {
    "c": "C52",
    "n": "Lan Yan",
    "a": "",
+   "r": "thợ đan, học trò tiên nhân",
+   "mind": "khéo, vui",
    "love": true
   },
   {
    "c": "C53",
    "n": "Zibai",
    "a": "",
+   "r": "Bạch Mã Tiên Nhân",
+   "mind": "bí ẩn, phóng khoáng",
    "love": true
   },
   {
    "c": "C54",
    "n": "Ekaterina",
    "a": "",
+   "r": "nhân viên Ngân Hàng Bắc Quốc",
+   "mind": "lễ độ, cứng",
    "love": true
   },
   {
    "c": "C55",
    "n": "Raiden Ei",
    "a": "Raiden Shogun, Ei, Lôi Thần",
+   "r": "Lôi Thần; con rối Shogun",
+   "mind": "nghiêm, cô độc, kiên định",
    "love": true
   },
   {
    "c": "C56",
    "n": "Yae Miko",
    "a": "Guuji Yae",
+   "r": "Cung Ti Đại Đền Narukami, hồ ly",
+   "mind": "tinh quái, hay trêu, tận tụy",
    "love": true
   },
   {
    "c": "C57",
    "n": "Kamisato Ayaka",
    "a": "",
+   "r": "tiểu thư Phủ Yashiro",
+   "mind": "duyên, chân thành, cô đơn",
    "love": true
   },
   {
    "c": "C58",
    "n": "Kamisato Ayato",
    "a": "",
+   "r": "gia chủ Kamisato",
+   "mind": "mưu sâu, ôn hòa",
    "love": true
   },
   {
    "c": "C59",
    "n": "Thoma",
    "a": "",
+   "r": "quản gia nhà Kamisato",
+   "mind": "ấm, khéo",
    "love": true
   },
   {
    "c": "C60",
    "n": "Kujou Sara",
    "a": "",
+   "r": "Đại tướng Tenryou, tengu",
+   "mind": "trung thành, nghiêm, thẳng",
    "love": true
   },
   {
    "c": "C61",
    "n": "Sangonomiya Kokomi",
    "a": "",
+   "r": "Tế tư Watatsumi",
+   "mind": "mưu lược, dịu, kín",
    "love": true
   },
   {
    "c": "C62",
    "n": "Gorou",
    "a": "",
+   "r": "Đại tướng kháng chiến",
+   "mind": "trung thành, dũng",
    "love": true
   },
   {
    "c": "C63",
    "n": "Arataki Itto",
    "a": "",
+   "r": "thủ lĩnh băng Arataki, oni",
+   "mind": "ồn, thật thà, liều",
    "love": true
   },
   {
    "c": "C64",
    "n": "Kuki Shinobu",
    "a": "",
+   "r": "phó băng Arataki",
+   "mind": "thực tế, đáo để",
    "love": true
   },
   {
    "c": "C65",
    "n": "Yoimiya",
    "a": "",
+   "r": "thợ pháo hoa",
+   "mind": "vui, dũng, tốt bụng",
    "love": true
   },
   {
    "c": "C66",
    "n": "Sayu",
    "a": "",
+   "r": "ninja Shuumatsuban",
+   "mind": "buồn ngủ, nhanh",
    "love": false
   },
   {
    "c": "C67",
    "n": "Kaedehara Kazuha",
    "a": "",
+   "r": "lãng khách trên thuyền Alcor",
+   "mind": "điềm, thơ, tự do",
    "love": true
   },
   {
    "c": "C68",
    "n": "Shikanoin Heizou",
    "a": "",
+   "r": "thám tử Tenryou",
+   "mind": "lanh, tự tin",
    "love": true
   },
   {
    "c": "C69",
    "n": "Kirara",
    "a": "",
+   "r": "yêu mèo giao hàng",
+   "mind": "vui, nhút",
    "love": true
   },
   {
    "c": "C70",
    "n": "Chiori",
    "a": "",
+   "r": "nhà may Inazuma ở Fontaine",
+   "mind": "kiêu, thẳng",
    "love": true
   },
   {
    "c": "C71",
    "n": "Yumemizuki Mizuki",
    "a": "",
+   "r": "yêu baku, thầy giấc mơ",
+   "mind": "dịu, tinh",
    "love": true
   },
   {
    "c": "C72",
    "n": "Kujou Takayuki",
    "a": "",
+   "r": "gia chủ Kujou, cấu kết Fatui",
+   "mind": "tham, cuồng",
    "love": true
   },
   {
    "c": "C73",
    "n": "Scaramouche",
    "a": "Wanderer, Kẻ Lang Thang",
+   "r": "Quan Chấp Hành 6 → Kẻ Lang Thang (từ S6)",
+   "mind": "kiêu, cay, sắc lưỡi",
    "love": true
   },
   {
    "c": "C74",
    "n": "Nahida",
    "a": "Kusanali, Thảo Thần",
+   "r": "Thảo Thần Kusanali",
+   "mind": "hiền, khôn, cô đơn",
    "love": false
   },
   {
    "c": "C75",
    "n": "Alhaitham",
    "a": "",
+   "r": "Thư ký Giáo Viện",
+   "mind": "lạnh, logic",
    "love": true
   },
   {
    "c": "C76",
    "n": "Cyno",
    "a": "",
+   "r": "Đại Phán Quan",
+   "mind": "nghiêm, công minh, đùa nhạt",
    "love": true
   },
   {
    "c": "C77",
    "n": "Tighnari",
    "a": "",
+   "r": "trưởng kiểm lâm rừng Avidya",
+   "mind": "sắc, chu đáo, thẳng",
    "love": true
   },
   {
    "c": "C78",
    "n": "Collei",
    "a": "",
+   "r": "kiểm lâm tập sự",
+   "mind": "nhút, chăm",
    "love": true
   },
   {
    "c": "C79",
    "n": "Nilou",
    "a": "",
+   "r": "vũ công nhà hát Zubayr",
+   "mind": "ngọt, chân thành",
    "love": true
   },
   {
    "c": "C80",
    "n": "Dehya",
    "a": "",
+   "r": "lính đánh thuê Eremite",
+   "mind": "trung thành, gan, ấm",
    "love": true
   },
   {
    "c": "C81",
    "n": "Candace",
    "a": "",
+   "r": "người canh làng Aaru",
+   "mind": "điềm, che chở",
    "love": true
   },
   {
    "c": "C82",
    "n": "Layla",
    "a": "",
+   "r": "học giả thiên văn, mộng du",
+   "mind": "mệt mỏi, giỏi",
    "love": true
   },
   {
    "c": "C83",
    "n": "Faruzan",
    "a": "",
+   "r": "học giả cổ, trăm tuổi dáng trẻ",
+   "mind": "tự ái, cổ hủ",
    "love": true
   },
   {
    "c": "C84",
    "n": "Kaveh",
    "a": "",
+   "r": "kiến trúc sư",
+   "mind": "lý tưởng, dễ xúc động, cháy túi",
    "love": true
   },
   {
    "c": "C85",
    "n": "Dori",
    "a": "",
+   "r": "thương nhân",
+   "mind": "tham, vui",
    "love": false
   },
   {
    "c": "C86",
    "n": "Sethos",
    "a": "",
+   "r": "hậu duệ đền Al-Ahmar",
+   "mind": "vui, kín",
    "love": true
   },
   {
    "c": "C87",
    "n": "Azar",
    "a": "",
+   "r": "Đại Hiền Giả",
+   "mind": "kiêu, lạnh",
    "love": true
   },
   {
    "c": "C88",
    "n": "Dottore",
    "a": "",
+   "r": "Quan Chấp Hành 2 (chết hẳn ở K10)",
+   "mind": "tàn nhẫn, tò mò",
    "love": true
   },
   {
    "c": "C89",
    "n": "Dunyarzad",
    "a": "",
+   "r": "tiểu thư thương gia, bệnh Eleazar",
+   "mind": "dịu, dũng",
    "love": true
   },
   {
    "c": "C90",
    "n": "Furina",
    "a": "Furina de Fontaine",
+   "r": "\"Thần Thủy\", người thường diễn 500 năm",
+   "mind": "kịch, cô đơn, dũng",
    "love": true
   },
   {
    "c": "C91",
    "n": "Neuvillette",
    "a": "",
+   "r": "Thẩm Phán Tối Cao, Vua Rồng Nước",
+   "mind": "công minh, xa cách, buồn",
    "love": true
   },
   {
    "c": "C92",
    "n": "Navia",
    "a": "",
+   "r": "chủ tịch Spina di Rosula",
+   "mind": "ấm, bướng, dũng",
    "love": true
   },
   {
    "c": "C93",
    "n": "Clorinde",
    "a": "",
+   "r": "Đấu sĩ Tòa",
+   "mind": "trầm, tận tụy, trọng danh dự",
    "love": true
   },
   {
    "c": "C94",
    "n": "Lyney",
    "a": "",
+   "r": "ảo thuật gia, Nhà Lò Sưởi",
+   "mind": "duyên, kín, che chở",
    "love": true
   },
   {
    "c": "C95",
    "n": "Lynette",
    "a": "",
+   "r": "trợ lý ảo thuật",
+   "mind": "lạnh mặt, trung thành",
    "love": true
   },
   {
    "c": "C96",
    "n": "Freminet",
    "a": "",
+   "r": "thợ lặn, Nhà Lò Sưởi",
+   "mind": "nhút, hiền",
    "love": true
   },
   {
    "c": "C97",
    "n": "Arlecchino",
    "a": "Người Cha, Peruere",
+   "r": "Quan Chấp Hành 4, \"Người Cha\"",
+   "mind": "lạnh, mưu, che chở con",
    "love": true
   },
   {
    "c": "C98",
    "n": "Wriothesley",
    "a": "",
+   "r": "Công tước Pháo Đài Meropide",
+   "mind": "điềm, công bằng",
    "love": true
   },
   {
    "c": "C99",
    "n": "Sigewinne",
    "a": "",
+   "r": "y tá Melusine",
+   "mind": "vui, chu đáo",
    "love": false
   },
   {
    "c": "C100",
    "n": "Charlotte",
    "a": "",
+   "r": "phóng viên báo Steambird",
+   "mind": "tò mò, lạc quan",
    "love": true
   },
   {
    "c": "C101",
    "n": "Chevreuse",
    "a": "",
+   "r": "đội trưởng tuần tra đặc biệt",
+   "mind": "nghiêm, chính trực",
    "love": true
   },
   {
    "c": "C102",
    "n": "Emilie",
    "a": "",
+   "r": "thợ nước hoa, giám định",
+   "mind": "lạnh, tỉ mỉ",
    "love": true
   },
   {
    "c": "C103",
    "n": "Escoffier",
    "a": "",
+   "r": "đầu bếp",
+   "mind": "khắt khe, tận tâm",
    "love": true
   },
   {
    "c": "C104",
    "n": "Mavuika",
    "a": "Hỏa Thần",
+   "r": "Hỏa Thần",
+   "mind": "thẳng, ấm, xả thân",
    "love": true
   },
   {
    "c": "C105",
    "n": "Kinich",
    "a": "",
+   "r": "thợ săn Con Cháu Tán Rừng",
+   "mind": "lạnh, thực dụng",
    "love": true
   },
   {
    "c": "C106",
    "n": "Ajaw",
    "a": "",
+   "r": "Chúa Rồng trong thân nhỏ, theo Kinich",
+   "mind": "khoác lác, ồn",
    "love": false
   },
   {
    "c": "C107",
    "n": "Mualani",
    "a": "",
+   "r": "hướng dẫn viên Dân Suối Nguồn",
+   "mind": "vui, trung thành",
    "love": true
   },
   {
    "c": "C108",
    "n": "Kachina",
    "a": "",
+   "r": "chiến binh nhí Con Cháu Tiếng Vọng",
+   "mind": "chăm, tự ti, bướng",
    "love": false
   },
   {
    "c": "C109",
    "n": "Xilonen",
    "a": "",
+   "r": "thợ rèn Con Cháu Tiếng Vọng",
+   "mind": "lười, tài, thẳng",
    "love": true
   },
   {
    "c": "C110",
    "n": "Chasca",
    "a": "",
+   "r": "Tộc Hoa Lông Vũ, saurian nuôi lớn",
+   "mind": "điềm, tận tụy, kín",
    "love": true
   },
   {
    "c": "C111",
    "n": "Citlali",
    "a": "",
+   "r": "Bậc Thầy Gió Đêm, phù thủy mấy trăm tuổi",
+   "mind": "cáu, ngại, che chở",
    "love": true
   },
   {
    "c": "C112",
    "n": "Ororon",
    "a": "",
+   "r": "Bậc Thầy Gió Đêm",
+   "mind": "lơ đãng, lạ, hiền",
    "love": true
   },
   {
    "c": "C113",
    "n": "Iansan",
    "a": "",
+   "r": "huấn luyện viên Tộc Phồn Thịnh",
+   "mind": "năng nổ, quyết",
    "love": false
   },
   {
    "c": "C114",
    "n": "Varesa",
    "a": "",
+   "r": "đô vật",
+   "mind": "hồn nhiên, mê ăn",
    "love": true
   },
   {
    "c": "C115",
    "n": "Ifa",
    "a": "",
+   "r": "bác sĩ saurian",
+   "mind": "thoải mái, tận tâm",
    "love": true
   },
   {
    "c": "C116",
    "n": "Capitano",
    "a": "",
+   "r": "Quan Chấp Hành 1 (chết ở N6)",
+   "mind": "trọng danh dự, trầm",
    "love": true
   },
   {
    "c": "C117",
    "n": "Atea",
    "a": "",
+   "r": "Người Giữ Nến Dân Suối Nguồn (mất trước N6)",
+   "mind": "hy sinh, nghiêm",
    "love": true
   },
   {
    "c": "C118",
    "n": "Lauma",
    "a": "",
+   "r": "Người Hát Trăng, Tộc Trăng Sương",
+   "mind": "hiền, tận hiến",
    "love": true
   },
   {
    "c": "C119",
    "n": "Flins",
    "a": "",
+   "r": "Người Giữ Đèn, tiên tộc 600–700 tuổi",
+   "mind": "lịch thiệp, rờn rợn, trung thành",
    "love": true
   },
   {
    "c": "C120",
    "n": "Aino",
    "a": "",
+   "r": "nhà phát minh nhí",
+   "mind": "vui, sáng tạo",
    "love": false
   },
   {
    "c": "C121",
    "n": "Ineffa",
    "a": "",
+   "r": "người máy, nửa thiện của Chúa Rồng thứ 11",
+   "mind": "tận tụy, chân thành, tò mò",
    "love": true
   },
   {
    "c": "C122",
    "n": "Nefer",
    "a": "",
+   "r": "trùm Viện Bí Mật",
+   "mind": "ranh, kịch",
    "love": true
   },
   {
    "c": "C123",
    "n": "Columbina",
    "a": "Damselette",
+   "r": "Quan Chấp Hành 3 → Nữ Thần Tam Nguyệt",
+   "mind": "mơ màng, dịu, cô đơn",
    "love": true
   },
   {
    "c": "C124",
    "n": "Jahoda",
    "a": "",
+   "r": "người lẻn của Viện Bí Mật",
+   "mind": "lém, tháo vát",
    "love": true
   },
   {
    "c": "C125",
    "n": "Illuga",
    "a": "",
+   "r": "đội trưởng Người Giữ Đèn",
+   "mind": "nhiệt, dũng",
    "love": true
   },
   {
    "c": "C126",
    "n": "Linnea",
    "a": "",
+   "r": "tiên tộc chim Điềm Báo",
+   "mind": "tò mò, hiền",
    "love": true
   },
   {
    "c": "C127",
    "n": "Sandrone",
    "a": "",
+   "r": "Quan Chấp Hành 7, người máy",
+   "mind": "kiêu, chỉn chu",
    "love": true
   },
   {
    "c": "C128",
    "n": "Vilemina",
    "a": "",
+   "r": "Tộc Trăng Sương, phản bội rồi tự cắt sừng",
+   "mind": "hối hận, rụt rè",
    "love": true
   },
   {
    "c": "C129",
    "n": "Rerir",
    "a": "",
+   "r": "Tội Nhân Khaenri'ah, kẻ báo thù",
+   "mind": "hận, ám ảnh",
    "love": false
   },
   {
    "c": "C130",
    "n": "Nữ hoàng Tsaritsa",
    "a": "Tsaritsa, Băng Thần",
+   "r": "Băng Thần",
+   "mind": "uy nghi, thương con dân",
    "love": true
   },
   {
    "c": "C131",
    "n": "Pierro",
    "a": "",
+   "r": "đứng đầu Fatui, người Khaenri'ah",
+   "mind": "kín, mưu sâu",
    "love": true
   },
   {
    "c": "C132",
    "n": "Pantalone",
    "a": "",
+   "r": "Quan Chấp Hành 9, Ngân Hàng Bắc Quốc",
+   "mind": "lịch, tham",
    "love": true
   },
   {
    "c": "C133",
    "n": "Pulcinella",
    "a": "",
+   "r": "Quan Chấp Hành 5, chủ tọa Veche",
+   "mind": "hiền mặt, xảo",
    "love": true
   },
   {
    "c": "C134",
    "n": "Alyosha",
    "a": "",
+   "r": "thợ săn, nhóm Rokot",
+   "mind": "thực tế, tốt bụng",
    "love": true
   },
   {
    "c": "C135",
    "n": "Mitya",
    "a": "",
+   "r": "nhà khoa học Cung Vũ Khí",
+   "mind": "thông minh, lười",
    "love": true
   },
   {
    "c": "C136",
    "n": "Odette",
    "a": "",
+   "r": "vũ công ballet, \"Lelek\"",
+   "mind": "dũng, nguyên tắc, kín",
    "love": true
   },
   {
    "c": "C137",
    "n": "Vesna",
    "a": "",
+   "r": "chỉ huy Druzhna, máu Vila",
+   "mind": "cuồng tín, trung thành",
    "love": true
   },
   {
    "c": "C138",
    "n": "Danica",
    "a": "",
+   "r": "Trưởng hầu gái cung",
+   "mind": "thẳng, trung thành",
    "love": true
   },
   {
    "c": "C139",
    "n": "Valeriy",
    "a": "",
+   "r": "chỉ huy tiểu đoàn",
+   "mind": "tận tụy, kiệm lời",
    "love": true
   },
   {
    "c": "C140",
    "n": "Vodyanitsa",
    "a": "",
+   "r": "yêu nước, ca sĩ",
+   "mind": "kịch, chăm lo",
    "love": true
   },
   {
    "c": "C141",
    "n": "Noy",
    "a": "",
+   "r": "chúa tiên tộc",
+   "mind": "khiêm, sống sót",
    "love": false
   },
   {
    "c": "C142",
    "n": "Skirk",
    "a": "",
+   "r": "thầy của Childe, từ Vực Sâu",
+   "mind": "lạnh, khác người",
    "love": true
   },
   {
    "c": "C143",
    "n": "Nicole",
    "a": "",
+   "r": "thiên thần Hội Phù Thủy",
+   "mind": "lặng, khôn",
    "love": true
   },
   {
    "c": "C144",
    "n": "Alice",
    "a": "",
+   "r": "phù thủy Hội Phù Thủy, mẹ Klee",
+   "mind": "tưng tửng, quyền năng",
    "love": true
   },
   {
    "c": "C145",
    "n": "Rhinedottir",
    "a": "",
+   "r": "\"Gold\", Tội Nhân, người tạo Albedo",
+   "mind": "lạnh, tò mò",
    "love": true
   },
   {
    "c": "C146",
    "n": "Katheryne",
    "a": "",
+   "r": "lễ tân Hội Mạo Hiểm (người máy)",
+   "mind": "lễ độ, khuôn",
    "love": false
   },
   {
    "c": "C147",
    "n": "Teucer",
    "a": "",
+   "r": "em trai Childe",
+   "mind": "ngây thơ",
    "love": false
   },
   {
    "c": "C148",
    "n": "Tonia",
    "a": "",
+   "r": "em gái Childe",
+   "mind": "ngoan",
    "love": false
   },
   {
    "c": "C149",
    "n": "Direidyth",
    "a": "",
+   "r": "cô bé Khaenri'ah tìm \"Đấng Cứu Thế\" (N8)",
+   "mind": "rụt rè, kiên trì",
    "love": false
   },
   {
    "c": "C150",
    "n": "Ronova",
    "a": "",
+   "r": "Bóng Thần Chết, một trong Bốn Bóng",
+   "mind": "lạnh, tuyệt đối",
    "love": false
   }
  ],
