@@ -5756,6 +5756,9 @@ html[data-kit] .w-art img:not(.tall) { object-fit: contain; object-position: 50%
     for (const y of (pinData && Array.isArray(pinData._gone) ? pinData._gone : [])) pinSet.add(pinUrl(y));
     return pinSet;
   }
+  /* Ảnh đã bỏ khỏi #pinArt: phiên cũ còn giữ thì gỡ, kể cả người có ảnh chính Cậu chọn */
+  let pinGoneSet = null;
+  function pinGone() { if (pinGoneSet) return pinGoneSet; pinLoad(); pinGoneSet = new Set((pinData && Array.isArray(pinData._gone) ? pinData._gone : []).map(pinUrl)); return pinGoneSet; }
   const pinSig = (list) => { let x = 7; const s = list.join(' '); for (let i = 0; i < s.length; i++) x = (x * 31 + s.charCodeAt(i)) | 0; return list.length + ':' + (x >>> 0).toString(36); };
   function pinFind(grp, names) {
     for (const nm of names) {
@@ -6005,12 +6008,13 @@ html[data-kit] .w-art img:not(.tall) { object-fit: contain; object-position: 50%
       if (own && !(adult && pinHasX(hit))) gal = [own].concat(gal.filter((x) => x !== own));
       if (!own && !gal.length && (e.noArt || (e.img && pinVAll().has(e.img)))) gal = (kk ? pinPlotSlots(p, grp).get(kk.c) : sessSlots().get(e.id)) || pinVibe(grp, e.name, [kk ? pinAgeT(kk) + pinKText(kk) : pinRow(e.code), e.name, e.alias || '', e.note || ''].join(' '), adult);
       if (!gal.length) continue;
-      const sig = pinSig(gal);
+      /* g2: đồng bộ lại mọi phiên một lần để gỡ ảnh đã bỏ (_gone) */
+      const sig = 'g2:' + pinSig(gal);
       if (e.pinv === sig) continue;
       const u = gal[0];
-      const mine = e.img && !pinAll().has(e.img) && !pinVAll().has(e.img) && (e.pin ? e.img !== e.pin : !pinAuto(e.img));
+      const mine = e.img && !pinGone().has(e.img) && !pinVAll().has(e.img) && (e.pin ? e.img !== e.pin : !pinAuto(e.img));
       const have = imgsOf(e);
-      if (mine) e.imgs = have.concat(gal.filter((x) => !have.includes(x)));
+      if (mine) { const gn = pinGone(); e.imgs = have.filter((x) => !gn.has(x)).concat(gal.filter((x) => !have.includes(x))); }
       else {
         const all = pinAll();
         e.img = u;
